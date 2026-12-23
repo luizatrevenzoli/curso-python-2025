@@ -33,6 +33,35 @@ dados_teo["estado civil"] = "casado"
 
 print(dados_teo)
 
+# %% 
 
+print("chaves: ", dados_teo.keys)
+
+# acessa as chaves do dicionário
+
+print(dados_teo.values())
+print("Items: ", dados_teo.items())
+
+# %% 
+
+for i in [10,20,45,28,"Téo"]:
+    print(i)
+
+
+# %%
+
+for i in dados_teo:
+    print(i, "->", dados_teo[i])
+
+# %% 
+
+# %%
+for item in dados_teo.items():
+    print(item)
+
+# %% 
+
+for [chave, valor] in dados_teo.items():
+    print(chave, "->", valor)
 
 
